@@ -1,3 +1,6 @@
+## Hi there 👋
+
+
 # 💫 About Me:
 Backend-focused developer building scalable, production-ready systems with Django, DRF, and modern DevOps workflows. I care about clean architecture, practical problem-solving, and shipping real projects — not just writing tutorial code.<br><br>What I actually do:<br><br>Build full e-commerce systems (auth, cart, payments, orders, admin workflows)<br><br>Design stable REST APIs with proper auth, permissions, throttling<br><br>Deploy apps using Docker, GitHub Actions CI/CD, and AWS services<br><br>Structure code so it’s readable, maintainable, and easy to scale<br><br>Currently leveling up:<br><br>Infrastructure as Code (Terraform)<br><br>ECS + ECR deployments<br><br>Monitoring & logging for production<br><br>Performance optimization for Django/DRF APIs<br><br>How I work:<br><br>No overengineering — I ship<br><br>Test, automate, deploy<br><br>Fix root causes instead of patching symptoms<br><br>Keep code clean and predictable<br><br>Long-term goal:<br>Build large-scale, cloud-deployed systems with proper DevOps pipelines and real engineering discipline.
 
